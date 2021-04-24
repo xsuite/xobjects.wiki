@@ -14,7 +14,7 @@ Conversion tables
 - ``const double *restrict x``
    - ``Arg(atype=xo.Float64, pointer=True, name='x', const=True)``
    - takes np array, xo.Float64 arrays
-- ``Float64_N x``  where ``Floa64_N``  
+- ``Float64_N x``  
    - ``Arg(atype=xo.Float64[:], name='x')``
    -  takes xo.Float64[:] objects that are decleared as ``typedef Struct Float64_N *restrict Float64_N`` 
 - ``const char* x``
