@@ -1,0 +1,15 @@
+Random notes
+==============
+
+Kernel interface
+------------------
+
+Arguments
+
+Simple table
+
+- ``double x`` -> ``Arg(atype=xo.Float64,name='x')``  takes: python scalar, np scalars
+- ``double *restrict x`` -> ``Arg(atype=xo.Float64,name='x')`` np array, xo.Float64 arrays
+- ``double *restrict x`` -> ``Arg(atype=xo.Float64,name='x')`` np array, xo.Float64 arrays
+
+
